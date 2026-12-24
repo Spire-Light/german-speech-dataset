@@ -1,6 +1,6 @@
 # German Speech Dataset
 
-Free sample recordings from Spirelight's off-the-shelf German speech dataset. 1,534 hours of unscripted German recorded in January and February 2026: 1,012 hours of two-person conversation, each speaker on their own channel, and 522 hours of monologue, with machine transcripts and word-level timestamps. Speakers are mostly in Germany, with Austrian and Swiss speakers too. Download access within 24 hours of a signed order.
+Free sample recordings from Spirelight's off-the-shelf German speech dataset. 1,480 hours of unscripted German recorded in January and February 2026: 980 hours of two-person conversation, each speaker on their own channel, and 500 hours of monologue, with machine transcripts and word-level timestamps. Speakers are mostly in Germany, with Austrian and Swiss speakers too. Download access within 24 hours of a signed order.
 
 **Full dataset, pricing and quotes:** [spirelight.ai/datasets/german](https://www.spirelight.ai/datasets/german?src=github-german)
 
@@ -38,16 +38,16 @@ print(ds[0]["text"][:300])
 
 | Recording type | Recordings | Hours | Average length |
 | --- | ---: | ---: | ---: |
-| Conversation, business topics | 989 | 506.5 | 31 min |
-| Conversation, open topics | 982 | 505.9 | 31 min |
-| Monologue | 1,013 | 521.8 | 31 min |
+| Conversation, business topics | 947 | 488.0 | 31 min |
+| Conversation, open topics | 950 | 491.7 | 31 min |
+| Monologue | 972 | 500.3 | 31 min |
 
-| Speaker location | Hours |
+| Speaker location | Conversation hours |
 | --- | ---: |
-| Germany | 1,175 |
-| Austria | 224 |
-| Switzerland | 60 |
-| Other or not stated | 75 |
+| Germany | 748 |
+| Austria | 153 |
+| Switzerland | 59 |
+| Other or not stated | 20 |
 
 Speakers' home regions include Berlin, Hamburg, Bremen, Hesse, Saxony, Bavaria, Baden-Württemberg, North Rhine-Westphalia, Rhineland-Palatinate and Schleswig-Holstein in Germany, Vienna, Styria and Carinthia in Austria, and Zürich in Switzerland.
 
@@ -55,10 +55,10 @@ Speakers' home regions include Berlin, Hamburg, Bremen, Hesse, Saxony, Bavaria, 
 - **Recorded:** 2026-01-25 to 2026-02-28
 - **Audio:** 48 kHz WAV. Conversations: stereo, one speaker per channel, plus one file per speaker. Monologues: mono. Bit depth is 16 or 24 depending on the recording.
 - **Devices and setting:** 96% recorded on a laptop or PC and about 4% on a phone, in quiet indoor settings.
-- **Transcripts:** Machine transcripts with speaker labels, segment start and end times and word-level timestamps, as TXT and JSON, for 1,533 of the 1,534 hours. Not human-reviewed.
+- **Transcripts:** Machine transcripts with speaker labels, segment start and end times and word-level timestamps, as TXT and JSON, for every recording. Not human-reviewed. About 5% of the conversation hours are transcribed before delivery.
 - **Topics:** More than 2,300 distinct topic labels, from job interviews and travel agency calls to food, music, AI and philosophy.
 - **Licence:** commercial use under a written licence; voice cloning is excluded.
-- **Price:** $35 per audio hour for all 1,534 hours ($53,690); a part of the dataset is quoted.
+- **Price:** $35 per audio hour for all 1,480 hours ($51,800); a part of the dataset is quoted.
 - **Delivery:** download access within 24 hours of a signed order.
 
 ## Good for
