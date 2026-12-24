@@ -8,4 +8,4 @@ Copyright 2026 Spire Light ApS, Denmark.
 4. The files are provided as is, without warranty of any kind. To the extent the law allows, Spire Light ApS is not liable for any loss or damage arising from their use.
 5. This licence is governed by Danish law, and the courts of Copenhagen have jurisdiction over any dispute.
 
-The full German speech dataset (1,534 hours) is licensed commercially on a written order: https://www.spirelight.ai/datasets/german
+The full German speech dataset (1,480 hours) is licensed commercially on a written order: https://www.spirelight.ai/datasets/german
