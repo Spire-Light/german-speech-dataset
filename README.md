@@ -1,6 +1,6 @@
 # German Speech Dataset
 
-Free sample recordings from Spirelight's off-the-shelf German speech dataset. 1,480 hours of unscripted German recorded in January and February 2026: 980 hours of two-person conversation, each speaker on their own channel, and 500 hours of monologue, with machine transcripts and word-level timestamps. Speakers are mostly in Germany, with Austrian and Swiss speakers too. Download access within 24 hours of a signed order.
+Free sample recordings from Spirelight's off-the-shelf German speech dataset. 1,480 hours of German speech recorded in January and February 2026: 980 hours of two-person conversation, each speaker on their own channel, and 500 hours of monologue, with machine transcripts and word-level timestamps. Speakers are mostly in Germany, with Austrian and Swiss speakers too. Download access within 24 hours of a signed order.
 
 **Full dataset, pricing and quotes:** [spirelight.ai/datasets/german](https://www.spirelight.ai/datasets/german?src=github-german)
 
@@ -63,7 +63,7 @@ Speakers' home regions include Berlin, Hamburg, Bremen, Hesse, Saxony, Bavaria, 
 
 ## Good for
 
-- Training and evaluating German ASR (speech recognition) on unscripted speech rather than read sentences.
+- Training and evaluating German ASR (speech recognition) on long conversations and monologues rather than short read sentences.
 - Speaker diarization: in the conversations each speaker has their own channel, so turns and overlaps can be read from the channels.
 - Voice agents and turn-taking research: real interruptions, backchannels and topic changes.
 
@@ -71,7 +71,7 @@ Not for voice cloning or imitating a speaker.
 
 ## How the samples differ from free corpora
 
-Common Voice and FLEURS are short sentences read aloud, and MLS is audiobooks read aloud. These recordings are unscripted conversation and monologue, 31 minutes per recording on average.
+Common Voice and FLEURS are short sentences read aloud, and MLS is audiobooks read aloud. These recordings are conversations and monologues, 31 minutes per recording on average.
 
 ## Licence for this sample
 
